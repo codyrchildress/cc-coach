@@ -44,7 +44,23 @@ python3 plugins/coach/scripts/analyze.py --days 30
 python3 plugins/coach/scripts/render.py
 ```
 
+## Live panel
+
+While you work, a **Coach** pane sits beside the chat (desktop app, terminal and VS Code) and updates on every prompt and tool call. Reopen it with `/coach-live`.
+
+| Signal | Shows |
+|---|---|
+| Course correction | Corrections in a row, and the share of prompts that were corrections |
+| Verification | Edits since the last test, build or lint run |
+| Last prompt | Vague or specific, whether it names files or code, whether it says what "done" is |
+
+Nudges appear above the prompt, with a **Dismiss** button:
+- three corrections in a row: try restating the constraint, or what "done" looks like;
+- five or more edits without a test or build at the end of a turn: ask Claude to prove it works.
+
+The live pane uses the same patterns as `analyze.py` and counts only your main conversation, not subagents. It is built on Claude Code's function-hook plugin API (`hooks/register.tsx`), which is early access and may change between releases. Run its tests with `claude plugin test plugins/coach`.
+
 ## Roadmap
-- **Live panel:** hooks (`UserPromptSubmit`, `PostToolUse`, `Stop`) feed a rolling score and nudges ("third correction in a row, try restating the constraint").
+- Live panel: compare live signals against your last report card's baseline.
 - Per-project report cards, plus CLAUDE.md suggestions you can apply in one click.
 - Team mode: an anonymized, aggregated version for onboarding.

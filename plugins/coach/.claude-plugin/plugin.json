@@ -1,7 +1,15 @@
 {
   "name": "coach",
-  "version": "0.1.0",
-  "description": "Grades how well YOU use Claude Code: per-domain report card, evidence and recommendations from your local session history.",
-  "author": { "name": "Cody" },
-  "keywords": ["coaching", "analytics", "report-card", "productivity"]
+  "version": "0.2.0",
+  "description": "Grades how well YOU use Claude Code: per-domain report card from your session history, plus a live Coach pane and nudges while you work.",
+  "author": {
+    "name": "Cody"
+  },
+  "keywords": [
+    "coaching",
+    "analytics",
+    "report-card",
+    "productivity"
+  ],
+  "types": "./types/index.d.ts"
 }
