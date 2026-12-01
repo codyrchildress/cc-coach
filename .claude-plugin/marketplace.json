@@ -1,0 +1,11 @@
+{
+  "name": "cc-coach",
+  "owner": { "name": "Cody" },
+  "plugins": [
+    {
+      "name": "coach",
+      "source": "./plugins/coach",
+      "description": "Grades how well YOU use Claude Code: report card + recommendations."
+    }
+  ]
+}

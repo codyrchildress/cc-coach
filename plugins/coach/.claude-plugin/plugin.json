@@ -1,0 +1,7 @@
+{
+  "name": "coach",
+  "version": "0.1.0",
+  "description": "Grades how well YOU use Claude Code: per-domain report card, evidence and recommendations from your local session history.",
+  "author": { "name": "Cody" },
+  "keywords": ["coaching", "analytics", "report-card", "productivity"]
+}
